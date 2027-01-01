@@ -9,7 +9,7 @@
 <!-- ══════════════ TYPING HEADLINE ══════════════ -->
 <a href="https://github.com/jccontrerasg08-cpu">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3200&pause=900&color=FDBB2D&center=true&vCenter=true&width=640&lines=US+Payroll+Analyst+%40+PepsiCo;Business+Analyst+%7C+Process+Automation;I+turn+manual+workflows+into+automated+ones;SQL+%E2%80%A2+Python+%E2%80%A2+Tableau+%E2%80%A2+FastAPI;Bilingual+ES%2FEN+%E2%80%A2+Based+in+M%C3%A9xico"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3200&pause=900&color=FDBB2D&center=true&vCenter=true&width=640&lines=Business+Analyst+%7C+Process+Automation;I+turn+manual+workflows+into+automated+ones;SQL+%E2%80%A2+Python+%E2%80%A2+Tableau+%E2%80%A2+FastAPI;Bilingual+ES%2FEN+%E2%80%A2+Based+in+M%C3%A9xico"
     alt="Typing intro"
   />
 </a>
@@ -17,9 +17,6 @@
 <br/>
 
 <!-- ══════════════ SOCIAL BADGES ══════════════ -->
-<a href="https://www.pepsico.com/">
-  <img src="https://img.shields.io/badge/PepsiCo-US%20Payroll%20Analyst-004B93?style=for-the-badge&logo=pepsi&logoColor=white" alt="PepsiCo" />
-</a>
 <a href="https://linkedin.com/in/juan-carlos-c-a19132211/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
@@ -37,7 +34,7 @@
 
 ## About Me
 
-**US Payroll Analyst at PepsiCo.** I build reproducible tools for business operations, public data, and workflow automation.
+**Business Analyst.** I build reproducible tools for business operations, public data, and workflow automation.
 
 ## Featured projects
 
@@ -179,8 +176,8 @@ flowchart LR
 
 ## Experience
 
-**US Payroll Analyst** · PepsiCo — San Nicolás de los Garza, México · `09/2026 – Present`
-> Full time, hybrid. US payroll operations on SAP: the process, the controls, and the handoff between payroll operations and the system of record.
+**Operations Analyst** · Global consumer goods company — México · `09/2026 – Present`
+> Full time, hybrid. Business operations on SAP: the process, the controls, and the handoff to the system of record. Details on LinkedIn.
 
 **Freelance Developer** · Confidential client — Remote · `02/2025 – Present`
 > Analyze business processes and gather requirements to develop private workflow automation.
