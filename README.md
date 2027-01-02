@@ -96,7 +96,7 @@ focus:        Requirements gathering → workflow documentation → automation
 | [agent-traffic-intelligence](https://github.com/jccontrerasg08-cpu/agent-traffic-intelligence) | Explainable classification of automated or AI-originated web traffic. Pre-alpha, observe-only: it does not block or change traffic. Lab: [ati-observation-lab](https://github.com/jccontrerasg08-cpu/ati-observation-lab). |
 | [sat-cfdi-status](https://github.com/jccontrerasg08-cpu/sat-cfdi-status) | Public CFDI status check and a local XML reader. |
 | [PNG-PDF](https://github.com/jccontrerasg08-cpu/PNG-PDF) | A file in, a PDF out. Web, API, CLI, or Telegram. Nothing is stored. |
-| [Inventory Lab](https://whoisjuca-production.up.railway.app/inventory-lab.html) | An interactive demo of inventory and lot-sizing decisions using synthetic scenarios. |
+| [Inventory Lab](https://jccontrerasg08-cpu.github.io/WhoIsJuca/inventory-lab.html) | An interactive demo of inventory and lot-sizing decisions using synthetic scenarios. |
 
 ---
 
